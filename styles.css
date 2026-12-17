@@ -616,3 +616,10 @@ body {
     max-width: 100%;
   }
 }
+footer {
+  background-color: #1e293b;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+}
