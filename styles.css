@@ -198,31 +198,6 @@ main form > label:has(input[type="checkbox"]) {
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-.profile-pic {
-    width: 100%;
-    max-height: auto;
-    border-radius: 10%;
-    object-fit: contain;
-    margin: 0 auto;
-    display: block;
-}
-
 .normal-pic {
     width: auto;
     max-height: 300px;
