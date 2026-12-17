@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curtis Shop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a class="links" href="#">Curtis</a> 
+            <ul class="links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="shop-curtis.html" class="active">Shop</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+            <button type="button" class="cart-toggle-btn" onclick="toggleCart()">
+                Cart (<span id="cart-count">0</span>)
+            </button>
+        </nav>
+        <h1><i>Curtis Shop</i></h1>
+        <p>Whether you’re prototyping your next big idea or upgrading your workstation, we stock the hardware that gets the job done. From microcontrollers and software to high-performance components, dev boards, and diagnostic tools—every part is vetted for reliability and performance.  </p>
+    </header>
+
+    <main> 
+        <div>
+            <div class="product-card">
+                <img src="arduino.jpeg" alt="Arduino" class="product-img">
+                <div class="product-info">
+                    <h3><b>Arduino Uno R3</b> - Microcontroller Board</h3>
+                    <p class="price">Price: $25.99</p>
+                    <p class="description">Arduino Uno R3 is a microcontroller board based on the ATmega328P. It has 14 digital input/output pins, 6 analog inputs, and a USB connection for programming and power. Ideal for beginners and hobbyists.</p>
+                </div>
+            
+                <div class="product-actions">
+                    <div class="quantity-controls">
+                        <button type="button" onclick="changeQty(this, -1)">-</button>
+                        <input type="number" class="qty-input"  value="1" min="1" readonly>
+                        <button type="button" onclick="changeQty(this, 1)">+</button>
+                    </div>
+                    <button type="button" class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+                </div>
+            </div>
+
+
+
+            <div class="product-card">
+                <img src="autocad.jpg" alt="AutoCAD" class="product-img">
+                <div class="product-info">
+                    <h3><b>AutoCAD 2023</b> - Computer-Aided Design Software</h3>
+                    <p class="price">Price: $1,299.99</p>
+                    <p class="description">AutoCAD 2023 is a powerful computer-aided design software for creating 2D and 3D designs. It offers a comprehensive set of tools for architects, engineers, and designers.</p>
+                </div>
+           
+                <div class="product-actions">
+                    <div class="quantity-controls">
+                        <button type="button" onclick="changeQty(this, -1)">-</button>
+                        <input type="number" class="qty-input"  value="1" min="1" readonly>
+                        <button type="button" onclick="changeQty(this, 1)">+</button>
+                    </div>
+                    <button type="button" class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+                </div>
+            </div>
+            
+
+
+            <div class="product-card">
+                <img src="CE Resouces.jpg" alt="Computer Engineering Resources" class="product-img">
+                <div class="product-info">
+                    <h3><b>Computer Engineering Resources</b> - Educational Materials</h3>
+                    <p class="price">Price: $29.99</p>
+                    <p class="description">A comprehensive collection of resources for computer engineering students and professionals, including textbooks, tutorials, and online courses.</p>
+                </div>
+          
+                <div class="product-actions">
+                    <div class="quantity-controls">
+                        <button type="button" onclick="changeQty(this, -1)">-</button>
+                        <input type="number" class="qty-input"  value="1" min="1" readonly>
+                        <button type="button" onclick="changeQty(this, 1)">+</button>
+                    </div>
+                    <button type="button" class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+                </div>
+            </div>
+
+
+
+            <div class="product-card">
+                <img src="ethernet kit.jpg" alt="Ethernet Kit" class="product-img">
+                <div class="product-info">
+                    <h3><b>Ethernet Kit</b> - Networking Components</h3>
+                    <p class="price">Price: $39.99</p>
+                    <p class="description">A complete Ethernet networking kit with cables, crimping tool, and accessories for setting up local networks.</p>
+                </div>
+            
+                <div class="product-actions">
+                    <div class="quantity-controls">
+                        <button type="button" onclick="changeQty(this, -1)">-</button>
+                        <input type="number" class="qty-input"  value="1" min="1" readonly>
+                        <button type="button" onclick="changeQty(this, 1)">+</button>
+                    </div>
+                    <button type="button" class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+                </div>
+            </div>
+
+
+
+            <div class="product-card">
+                <img src="past questions.webp" alt="Past Questions" class="product-img">
+                <div class="product-info">
+                    <h3><b>Past Questions</b> - Exam Preparation</h3>
+                    <p class="price">Price: $9.99</p>
+                    <p class="description">A collection of past examination questions and answers for computer engineering students.</p>
+                </div>
+            
+                <div class="product-actions">
+                    <div class="quantity-controls">
+                        <button type="button" onclick="changeQty(this, -1)">-</button>
+                        <input type="number" class="qty-input"  value="1" min="1" readonly>
+                        <button type="button" onclick="changeQty(this, 1)">+</button>
+                    </div>
+                    <button type="button" class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+                </div>
+            </div>
+
+            
+        </div>      
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Curtis Shop. All rights reserved.</p>
+    </footer>
+
+
+    <div id="cart-overlay" class="cart-overlay" onclick="toggleCart()"></div>
+
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button type="button" class="close-btn" onclick="toggleCart()">&times;</button>
+        </div>
+
+        <div id="cart-items" class="cart-items">
+            <p class="empty-msg">Your cart is currently empty.</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span>$<span id="cart-total-price">0.00</span></span>
+            </div>
+            <button type="button" class="checkout-btn" onclick="checkout()">Checkout</button>
+        </div>
+  </div>
+
+  <script src="shop.js"></script>
+
+</body>
+</html>

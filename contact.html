@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Curtis</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a class="links" href="#">Curtis</a> 
+            <ul class="links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="shop-curtis.html">Shop</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+        <h1>Contact Curtis Shop</h1>
+    </header>
+
+    <main>
+        
+        <p>If you have any questions or feedback, please feel free to reach out to us!</p>
+        <p>Email: info@curtisshop.com</p>
+        <p>Phone: (059) 957-9170</p>
+        
+        <div>   
+            <form>
+                <label for='name'>Full Name</label>
+                <input type="text" id="name" name="Name" 
+                    placeholder = "Enter your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="Email"
+                    placeholder="email@st.knust.edu.gh" required>
+                <label for="year">Year of Study</label>
+
+                <select id="year" name="Year of Study" required>
+                
+                    <option>1st Year</option>
+                    <option>2nd Year</option>
+                    <option>3rd Year</option>
+                    <option>4th Year</option>
+                </select>
+
+                <fieldset>
+                    <legend>Preferred Day of Appointment</legend>
+                    <label><input type="radio" name="day" value="Thursday"> Thursday</label>  
+                    <label><input type="radio" name="day" value="Friday">Friday</label>
+                    <label><input type="radio" name="day" value="Saturday">Saturday</label>
+
+                </fieldset>
+                
+                <label for="msg">Message for me</label>
+                <textarea id="msg" name="msg" rows="4"></textarea>
+
+                <label><input type="checkbox" name="updates"> Subscribe for updates</label>
+                
+                <button type="submit" class="submit-button ">Send</button>
+
+
+    
+            </form>
+
+            
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Curtis Shop. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
